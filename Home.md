@@ -1,6 +1,7 @@
 # Introduction
 
 Wikipedia explorer is a javascript based website which can be used to get search results from [Wikipedia](https://www.wikipedia.org).
+
 This website displays search results for a particular term with links to their original Wikipedia Page.
 
 # API
